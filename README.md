@@ -38,34 +38,6 @@ Enthusiastic **AI & ML Engineering student** with a strong foundation in machine
 - Git & GitHub  
 
 ---
-
-## 🚀 Projects  
-
-### **📌 AI Judicial Decision Making System (Sept 2024 – Dec 2024)**
-- Built an **AI-powered judicial decision-making system** analyzing historical case data to predict outcomes.  
-- Enhanced efficiency, reduced case backlogs, ensured transparency & fairness.  
-- Focused on **explainability, bias mitigation & ethical AI usage**.  
-- **Role:** Backend Developer  
-:contentReference[oaicite:2]{index=2}
-
----
-
-### **📌 Deepfake Anomaly Detection V2 (Dec 2024)**
-- Designed a deep-learning model to detect **image-based facial manipulations**.  
-- Detected subtle anomalies in textures & facial features.  
-- Improved robustness across diverse datasets.  
-:contentReference[oaicite:3]{index=3}
-
----
-
-### **📌 Tic-Tac-Toe using Streamlit (Sept 2024)**
-- Built an **AI-powered Tic-Tac-Toe** with intelligent move suggestions.  
-- Responsive, smooth UI for real-time interaction.  
-- Deployed for easy web usage.  
-:contentReference[oaicite:4]{index=4}
-
----
-
 ## 📰 Publications  
 
 ### **AI Judicial Decision Making System — JETIR (July 2025, Volume 12 Issue 7)**
@@ -125,7 +97,6 @@ St. Lawrence English Medium School — 78.97%
 
 ## 🌍 Languages Known  
 English | Hindi | Kannada | Tulu  
-:contentReference[oaicite:10]{index=10}
 
 ---
 
